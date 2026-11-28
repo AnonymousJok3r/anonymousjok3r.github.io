@@ -41,7 +41,8 @@
 * [Assertion](offsec-labs/assertion.md)
 * [Djinn3](offsec-labs/djinn3.md)
 * [Election1](offsec-labs/election1.md)
-* [BTRsys2.1](offsec-labs/btrsys2.1.md)
+* [Pwned1](offsec-labs/pwned1.md)
+* [Solstice](offsec-labs/solstice.md)
 
 ***
 

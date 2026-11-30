@@ -33,7 +33,7 @@
 * [BBSCute](offsec-labs/bbscute.md)
 * [Blogger](offsec-labs/blogger.md)
 * [FunEasyBoxEnum](offsec-labs/funeasyboxenum.md)
-* [GlassGlowSmile](offsec-labs/glassglowsmile.md)
+* [GlasgowSmile](offsec-labs/glasgowsmile.md)
 * [Stapler](offsec-labs/stapler.md)
 * [DC-1](offsec-labs/dc-1.md)
 * [SoSimple](offsec-labs/sosimple.md)

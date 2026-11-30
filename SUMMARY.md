@@ -43,6 +43,7 @@
 * [Election1](offsec-labs/election1.md)
 * [Pwned1](offsec-labs/pwned1.md)
 * [Solstice](offsec-labs/solstice.md)
+* [Sunset Midnight](offsec-labs/sunset-midnight.md)
 
 ***
 

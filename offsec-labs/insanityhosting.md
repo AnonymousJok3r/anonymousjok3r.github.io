@@ -90,7 +90,7 @@ test" UNION SELECT 1,column_name,null,null from information_schema.columns where
 
 <figure><img src="../.gitbook/assets/image (729).png" alt=""><figcaption></figcaption></figure>
 
-not able to crack the hashes so moved on with another user table which is located in mysql.user
+Couldn't crack the hashes, so I pivoted to checking the `mysql.user` table instead.
 
 <figure><img src="../.gitbook/assets/image (731).png" alt=""><figcaption></figcaption></figure>
 

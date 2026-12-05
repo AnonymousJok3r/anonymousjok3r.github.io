@@ -44,6 +44,7 @@
 * [Pwned1](offsec-labs/pwned1.md)
 * [Solstice](offsec-labs/solstice.md)
 * [Sunset Midnight](offsec-labs/sunset-midnight.md)
+* [InsanityHosting](offsec-labs/insanityhosting.md)
 
 ***
 
